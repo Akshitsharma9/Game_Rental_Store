@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Game Store</h2>
+
+<div class="grid">
+
+
+  {% for g in games %}
+    <div class="card">
+      <img src="/static/game_images/{{ g.image }}" width="100%" height="150px">
+      <h3>{{ g.name }}</h3>
+      <p>Genre: {{ g.genre }} | Platform: {{ g.platform }}</p>
+      <p>Price: Rs {{ g.price }} | Rent: Rs {{ g.rent_price }} per chosen days</p>
+      <p>Status: <strong>{{ g.status }}</strong></p>
+
+      {% if g.status == "Available" %}
+        <a class="btn" href="{{ url_for('rent', game_id=g.game_id) }}">Rent Now</a>
+      {% else %}
+        <button class="btn disabled" disabled>Not Available</button>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
+{% endblock %}

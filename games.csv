@@ -1,0 +1,10 @@
+game_id,name,price,rent_price,genre,platform,status,image
+G1,GTA V,2999,120,Action,PC,Available,gtav.png
+G2,Red Dead Redemption 2,3999,180,Adventure,PC,Available,rdr2.jpg
+G3,FIFA 24,3499,150,Sports,PS5,Available,fc24.jpg
+G4,Cyberpunk,4999,200,Shooter,Xbox,Available,cyberpunk.jpg
+G5,Spider Man 2,4499,180,Action,PC,Available,spiderman2.jpg
+G6,God Of War RAGNAROK,1999,100,RPG,PC,Available,gow.jpg
+G7,Eldenring,3999,160,Adventure,PS5,Available,eldenring.jpg
+G8,Forza Horizon 5,4599,190,Racing,Xbox,Available,fh5.jpg
+G9,FIFA 25,4499,150,Sports,PC,Available,FC-25.jpg
